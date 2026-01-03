@@ -1,4 +1,4 @@
-baseURL = 'https://example.com'
+baseURL = "https://AlvaMarkelius.github.io/WildsFarm/"
 languageCode = ''
 title = 'Magnolia Default' # This can get overwritten by the single language files
 defaultContentLanguage = 'en'
